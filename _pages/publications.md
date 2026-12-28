@@ -13,7 +13,7 @@ nav_order: 3
 
 <div class="publications">
 
-<!-- {% include bib_search.liquid %} -->
+{% include bib_search.liquid %}
 
 {% bibliography %}
 
