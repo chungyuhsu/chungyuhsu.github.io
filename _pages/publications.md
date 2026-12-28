@@ -1,19 +1,19 @@
 ---
 layout: page
 permalink: /publications/
-title: Publications
-description: Journal articles and conference papers
+title: PUBLICATIONS
+description: 
 nav: true
-nav_order: 2
+nav_order: 3
 ---
 
 [Google Scholar](https://scholar.google.com/citations?user=7zB9HloAAAAJ)
-·
-[Download BibTeX]({{ '/assets/papers.bib' | relative_url }})
+<!-- · -->
+<!-- [Download BibTeX]({{ '/assets/papers.bib' | relative_url }}) -->
 
 <div class="publications">
 
-{% include bib_search.liquid %}
+<!-- {% include bib_search.liquid %} -->
 
 {% bibliography %}
 

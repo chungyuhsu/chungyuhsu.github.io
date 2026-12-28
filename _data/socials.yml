@@ -1,7 +1,7 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file
+# cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF file
 email: cyhsu.ee10@nycu.edu.tw # your email address
 # inspirehep_id: 1010907 # Inspire HEP author ID
 # rss_icon: true # comment this line to hide the RSS icon
@@ -11,7 +11,6 @@ scholar_userid: 7zB9HloAAAAJ # your Google Scholar ID
 linkedin_username: chungyu-hsu
 github_username: chungyuhsu
 orcid_id: 0009-0007-9400-2144
-letterboxd_id: chungyuhsu
 # custom_social: # can be any name here other than the ones already defined in the jekyll-socials plugin
 #   logo: https://www.alberteinstein.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png # can be png, svg, jpg
 #   title: Custom Social
