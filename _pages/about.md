@@ -26,6 +26,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<div style="text-align: justify;" markdown="1">
+
 I am a Ph.D. candidate in the Department of Photonics at
 [National Yang Ming Chiao Tung University (NYCU)](https://www.nycu.edu.tw/),
 Taiwan, where I am a member of the
@@ -41,3 +43,12 @@ communication.
 I received my M.S. degree in Photonics from National Chiao Tung
 University (NCTU) in 2021 and my B.S. degree in Physics from
 National Dong Hwa University (NDHU) in 2018.
+
+</div>
+
+<!-- Capitalize "selected publications" -->
+<style>
+  h2 a[href$="/publications/"] {
+    text-transform: capitalize;
+  }
+</style>
