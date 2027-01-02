@@ -23,7 +23,10 @@ scholar:
 {% bibliography -q @article %}
 
 <h2 id="conference-papers" class="bibliography">Conference Papers</h2>
-{% bibliography -q @inproceedings %}
+{% capture conference_papers %}
+  {% bibliography -q @inproceedings %}
+{% endcapture %}
+{{ conference_papers | replace: '<em>In ', '<em>' }}
 
 <h2 id="patents" class="bibliography">Patents</h2>
 {% bibliography -q @patent %}
@@ -32,3 +35,24 @@ scholar:
 {% bibliography -q @thesis %}
 
 </div>
+
+<!-- Change the color of note field -->
+<style>
+  /* Light mode */
+  .publications .periodical > em:first-child {
+    color: #245B96;
+  }
+
+  .publications .periodical + .periodical {
+    color: #B83232;
+  }
+
+  /* Dark mode */
+  html[data-theme="dark"] .publications .periodical > em:first-child {
+    color: #82B4E6;
+  }
+
+  html[data-theme="dark"] .publications .periodical + .periodical {
+    color: #FF8080;
+  }
+</style>
